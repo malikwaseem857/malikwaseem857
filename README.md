@@ -56,7 +56,7 @@ I aim to document my learning process, share useful resources, and contribute to
 🌍 Active contributor to scientific learning and open-source communities.
 🤝 Let's Connect
 I welcome opportunities to connect with plant scientists, bioinformaticians, computational biologists, researchers, and fellow learners.
-
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikwaseem857&layout=compact&langs_count=10&hide=html,jupyter%20notebook&theme=transparent&hide_border=true" height="165" alt="Most used languages"/>
 <p align="left"> <a href="https://github.com/malikwaseem857"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> <a href="https://www.linkedin.com/in/waseem-a-028202250/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="mailto:malikwaseem3802@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/> </a> </p>
 
 📊 GitHub Statistics
