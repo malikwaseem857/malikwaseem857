@@ -1,7 +1,7 @@
 Hi there 👋, I'm Waseem Akram
 <p align="center"> <img src="./assets/mascot-blink-wave.gif" width="160" alt="Coding from home mascot"/> </p>
 
-<h3 align="center"> Plant Scientist | Aspiring Plant Bioinformatician | Computational Biology Enthusiast </h3>
+<h3 align="center"> Plant Science Graduate | Aspiring Plant Bioinformatician | Computational Biology Enthusiast </h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=malikwaseem857&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views"/> </p>
 
